@@ -1,5 +1,5 @@
 import pytest
-from part_1.py import calculate_interest
+from part_1 import calculate_interest
 
 #VALID CALCULATIONS
 
